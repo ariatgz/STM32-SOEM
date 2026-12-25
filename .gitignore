@@ -1,0 +1,23 @@
+# Build output
+Debug/
+Release/
+build/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+
+# IDE
+.settings/
+.metadata/
+*.launch
+Backup/
+
+# OS
+.DS_Store
+Thumbs.db
